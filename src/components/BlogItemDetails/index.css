@@ -1,0 +1,19 @@
+/* Write your CSS code here */
+.div6 {
+  width: 70vw;
+  height: 100%;
+  margin: 10px;
+  border: 2px solid rgb(201, 198, 198);
+  padding: 20px;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+.src {
+  width: 100%;
+  height: 350px;
+}
+.hh{
+  text-align: center;
+}
